@@ -308,6 +308,40 @@
         }
         .waze-btn:hover { background-color: #00c3f5; transform: scale(1.03); }
 
+        /* 🟢 PIE DE PÁGINA: COPYRIGHT A LA IZQUIERDA, "ADMINISTRADO POR YAPASEO" A UN COSTADO */
+        .footer-bottom {
+            margin-top: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .footer-copy {
+            color: #fff;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+            font-size: 0.85rem;
+            font-weight: bold;
+            text-align: left;
+        }
+        .footer-credit {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #fff;
+            font-size: 0.85rem;
+            font-weight: bold;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+        }
+        .footer-credit img {
+            height: 28px;
+            width: auto;
+            object-fit: contain;
+            display: block;
+            transition: opacity 0.2s ease;
+        }
+        .footer-credit a:hover img { opacity: 0.8; }
+
         /* Adaptabilidad en pantallas medianas y celulares */
         @media(max-width: 992px) {
             .navbar { justify-content: center; padding: 20px 5%; }
@@ -320,6 +354,8 @@
             }
             .big-number { font-size: 8rem; }
             .manifesto-images img { height: 300px; }
+            .footer-bottom { justify-content: center; text-align: center; }
+            .footer-copy { text-align: center; }
         }
     </style>
 </head>
@@ -441,9 +477,17 @@
                 </a>
             </div>
             
-            <p style="margin-top: 50px; color: #fff; text-shadow: 1px 1px 3px rgba(0,0,0,0.8); font-size: 0.85rem; font-weight: bold;">
-                © 2026 HOLISTIC BUSINESS S.A.C. | RUC: 20610388885. Todos los derechos reservados.
-            </p>
+            <div class="footer-bottom">
+                <p class="footer-copy">
+                    © 2026 HOLISTIC BUSINESS S.A.C. | RUC: 20610388885. Todos los derechos reservados.
+                </p>
+                <div class="footer-credit">
+                    <span>Administrado por:</span>
+                    <a href="https://yapaseo.com" target="_blank" rel="noopener noreferrer" aria-label="Visitar el sitio web de Yapaseo">
+                        <img src="yapaseo.png" alt="Yapaseo">
+                    </a>
+                </div>
+            </div>
         </div>
     </footer>
 
